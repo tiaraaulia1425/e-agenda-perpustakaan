@@ -162,7 +162,7 @@ Sistem ini dikembangkan untuk:
 **Tiara Aulia Maharani**
 
 Program Studi Teknik Informatika  
-STMIK YMI Tegal
+UNIVERSITAS HARKAT NEGERI
 
 ## Lisensi
 
